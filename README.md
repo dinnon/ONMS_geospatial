@@ -15,7 +15,7 @@ Sanctuary managers and other non-technical staff. The tool should be simple to u
 
 ## Approach
 
-- **Platform:** Esri, built on the NOAA geoportal, with custom visuals layered on top (Experience Builder-style)
+- **Platform:** Esri, to be built on the NOAA geoportal, with custom visuals layered on top (Experience Builder-style)
 - **Landing page:** Sanctuary dropdown plus an interactive map that zooms to the selected sanctuary
 - **Spatial framework:** 
 - **Boundaries:** Actual sanctuary boundaries and shapefiles (via hosted https://www.fisheries.noaa.gov/inport/item/40112)
